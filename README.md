@@ -1,1 +1,1 @@
-# atr-demo
+Demonstration page. Access by code only.
